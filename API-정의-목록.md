@@ -95,5 +95,102 @@ GET /pet/{petSeq}/detail
 POST /adopt/{petSeq}
 ```
 **Request Parameters**
+{
+  visitDate : String(yyyy-mm-dd HH:mm:ss),
+}
+```
+## 입양 취소
+**URL**
+```
+PATCH /adopt/{petSeq}
+```
+**Request Parameters**
 {}
+```
+## 입양 확정
+**URL**
+```
+PATCH /adopt/{petSeq}/success
+```
+**Request Parameters**
+{}
+```
+## 관심 동물 추가
+**URL**
+```
+POST /pin/{petSeq}
+```
+**Request Parameters**
+{}
+```
+## 관심 동물 해제
+**URL**
+```
+DELETE /pin/{petSeq}
+```
+**Request Parameters**
+{}
+```
+## 관심 동물 리스트
+**URL**
+```
+GET /pin/list
+```
+**Request Parameters**
+{
+  page : int,
+  limit : int
+}
+```
+# 재화 관련 API
+## 충전
+**URL**
+```
+POST /charge/{amount}
+```
+**Request Parameters**
+{
+  chargeId : String(UUID)
+}
+```
+## 재화로그 리스트
+**URL**
+```
+GET /money/log/list
+```
+**Request Parameters**
+{
+  page : int,
+  limit : int
+}
+```
+## 재화로그 상세
+**URL**
+```
+GET /money/log/detail/{logSeq}
+```
+**Request Parameters**
+{}
+```
+# 후원 관련 API
+## 후원 필요 동물 리스트
+**URL**
+```
+GET /support/list
+```
+**Request Parameters**
+{
+  page : int,
+  limit : int
+}
+```
+## 후원하기
+**URL**
+```
+POST /support/{supportSeq}
+```
+**Request Parameters**
+{
+  money : int
+}
 ```
