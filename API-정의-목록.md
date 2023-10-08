@@ -87,6 +87,7 @@ GET /pet/list
 GET /pet/{petSeq}/detail
 ```
 **Request Parameters**
+```
 {}
 ```
 ## 입양 예약
