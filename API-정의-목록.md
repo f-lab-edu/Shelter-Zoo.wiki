@@ -96,6 +96,7 @@ GET /pet/{petSeq}/detail
 POST /adopt/{petSeq}
 ```
 **Request Parameters**
+```
 {
   visitDate : String(yyyy-mm-dd HH:mm:ss),
 }
@@ -106,6 +107,7 @@ POST /adopt/{petSeq}
 PATCH /adopt/{petSeq}
 ```
 **Request Parameters**
+```
 {}
 ```
 ## 입양 확정
@@ -114,6 +116,7 @@ PATCH /adopt/{petSeq}
 PATCH /adopt/{petSeq}/success
 ```
 **Request Parameters**
+```
 {}
 ```
 ## 관심 동물 추가
@@ -122,6 +125,7 @@ PATCH /adopt/{petSeq}/success
 POST /pin/{petSeq}
 ```
 **Request Parameters**
+```
 {}
 ```
 ## 관심 동물 해제
@@ -130,6 +134,7 @@ POST /pin/{petSeq}
 DELETE /pin/{petSeq}
 ```
 **Request Parameters**
+```
 {}
 ```
 ## 관심 동물 리스트
@@ -138,6 +143,7 @@ DELETE /pin/{petSeq}
 GET /pin/list
 ```
 **Request Parameters**
+```
 {
   page : int,
   limit : int
@@ -150,6 +156,7 @@ GET /pin/list
 POST /charge/{amount}
 ```
 **Request Parameters**
+```
 {
   chargeId : String(UUID)
 }
@@ -160,6 +167,7 @@ POST /charge/{amount}
 GET /money/log/list
 ```
 **Request Parameters**
+```
 {
   page : int,
   limit : int
@@ -171,6 +179,7 @@ GET /money/log/list
 GET /money/log/detail/{logSeq}
 ```
 **Request Parameters**
+```
 {}
 ```
 # 후원 관련 API
@@ -180,6 +189,7 @@ GET /money/log/detail/{logSeq}
 GET /support/list
 ```
 **Request Parameters**
+```
 {
   page : int,
   limit : int
@@ -191,6 +201,7 @@ GET /support/list
 POST /support/{supportSeq}
 ```
 **Request Parameters**
+```
 {
   money : int
 }
