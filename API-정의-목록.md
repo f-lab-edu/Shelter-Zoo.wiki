@@ -2,7 +2,7 @@
 ## 회원가입
 **URL**
 ```
-POST /sign/up
+POST /user/sign/up
 ```
 **Request Parameters**
 ```
@@ -15,7 +15,7 @@ POST /sign/up
 ## 이메일 중복 검사
 **URL**
 ```
-GET /email/check
+GET /user/email/check
 ```
 **Request Parameters**
 ```
@@ -26,7 +26,7 @@ GET /email/check
 ## 닉네임 중복 검사
 **URL**
 ```
-GET /nickname/check
+GET /user/nickname/check
 ```
 **Request Parameters**
 ```
@@ -37,7 +37,7 @@ GET /nickname/check
 ## 로그인
 **URL**
 ```
-POST /sign/in
+POST /user/sign/in
 ```
 **Request Parameters**
 ```
@@ -49,7 +49,7 @@ POST /sign/in
 ## 탈퇴
 **URL**
 ```
-PATCH /resign
+PATCH /user/resign
 ```
 **Request Parameters**
 ```
@@ -93,7 +93,7 @@ GET /pet/{petSeq}/detail
 ## 입양 예약
 **URL**
 ```
-POST /adopt/{petSeq}
+POST /pet/adopt/{petSeq}
 ```
 **Request Parameters**
 ```
@@ -104,7 +104,7 @@ POST /adopt/{petSeq}
 ## 입양 취소
 **URL**
 ```
-PATCH /adopt/{petSeq}
+PATCH /pet/adopt/{petSeq}
 ```
 **Request Parameters**
 ```
@@ -113,7 +113,7 @@ PATCH /adopt/{petSeq}
 ## 입양 확정
 **URL**
 ```
-PATCH /adopt/{petSeq}/success
+PATCH /pet/adopt/{petSeq}/success
 ```
 **Request Parameters**
 ```
@@ -122,7 +122,7 @@ PATCH /adopt/{petSeq}/success
 ## 관심 동물 추가
 **URL**
 ```
-POST /pin/{petSeq}
+POST /pet/pin/{petSeq}
 ```
 **Request Parameters**
 ```
@@ -131,7 +131,7 @@ POST /pin/{petSeq}
 ## 관심 동물 해제
 **URL**
 ```
-DELETE /pin/{petSeq}
+DELETE /pet/pin/{petSeq}
 ```
 **Request Parameters**
 ```
@@ -140,7 +140,7 @@ DELETE /pin/{petSeq}
 ## 관심 동물 리스트
 **URL**
 ```
-GET /pin/list
+GET /pet/pin/list
 ```
 **Request Parameters**
 ```
@@ -153,7 +153,7 @@ GET /pin/list
 ## 충전
 **URL**
 ```
-POST /charge/{amount}
+POST /money/charge/{amount}
 ```
 **Request Parameters**
 ```
