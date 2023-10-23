@@ -58,7 +58,7 @@ PATCH /user/resign
 ## 내 정보
 **URL**
 ```
-GET /my
+GET /user/me
 ```
 **Request Parameters**
 ```
