@@ -15,7 +15,7 @@ POST /user/sign/up
 ## 이메일 중복 검사
 **URL**
 ```
-GET /user/email/check
+GET /user/email/check/{email}
 ```
 **Request Parameters**
 ```
@@ -26,7 +26,7 @@ GET /user/email/check
 ## 닉네임 중복 검사
 **URL**
 ```
-GET /user/nickname/check
+GET /user/nickname/check/{nickname}
 ```
 **Request Parameters**
 ```
