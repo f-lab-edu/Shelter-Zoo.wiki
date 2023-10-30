@@ -37,7 +37,7 @@ GET /user/nickname/check/{nickname}
 ## 로그인
 **URL**
 ```
-POST /user/sign/in
+POST /user/login
 ```
 **Request Parameters**
 ```
