@@ -76,9 +76,7 @@ GET /pet/list
   gender : String,
   kind : String,
   neuter : String,
-  careAddr : String,
-  page : int,
-  limit : int
+  location : String
 }
 ```
 ## 동물 상세 페이지
