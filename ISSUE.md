@@ -1,5 +1,7 @@
 - Jenkins + Webhook을 이용한 자동 CI/CD환경 구축하기
   - [Jenkins + Webhook 을 이용한 자동 CI/CD환경 구축기(feat.NCP)](https://velog.io/@no-int/CICDJenkins-Github-NCP-%EB%B0%B0%ED%8F%AC%EA%B8%B0)
+- 동시성 관리와 무결성
+  - [예약의 동시성과 재화의 무결성 관리](https://velog.io/@no-int/%EC%98%88%EC%95%BD%EC%9D%98-%EB%8F%99%EC%8B%9C%EC%84%B1%EA%B3%BC-%EC%9E%AC%ED%99%94%EC%9D%98-%EB%AC%B4%EA%B2%B0%EC%84%B1-%EA%B4%80%EB%A6%AC)
 - 중복도가 높은 코드를 줄여보기
   - [인터셉터를 활용하여 코드 중복 줄이기](https://velog.io/@no-int/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-%EC%BD%94%EB%93%9C-%EC%A4%91%EB%B3%B5-%EC%A4%84%EC%9D%B4%EA%B8%B0)
 - 목표한 성능치를 내고 싶다면 어떻게 환경을 확장 시켜야할까?
