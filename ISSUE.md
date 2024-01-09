@@ -1,0 +1,10 @@
+- Jenkins + Webhook을 이용한 자동 CI/CD환경 구축하기
+  - [Jenkins + Webhook 을 이용한 자동 CI/CD환경 구축기(feat.NCP)](https://velog.io/@no-int/CICDJenkins-Github-NCP-%EB%B0%B0%ED%8F%AC%EA%B8%B0)
+- 중복도가 높은 코드를 줄여보기
+  - [인터셉터를 활용하여 코드 중복 줄이기](https://velog.io/@no-int/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC-%EC%BD%94%EB%93%9C-%EC%A4%91%EB%B3%B5-%EC%A4%84%EC%9D%B4%EA%B8%B0)
+- 목표한 성능치를 내고 싶다면 어떻게 환경을 확장 시켜야할까?
+  - [성능 테스트를 통해 더 나은 환경을 구성해 보자](https://velog.io/@no-int/Jmeter%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%ED%95%B4%EB%B3%B4%EC%9E%90)
+    - [Nginx로 로드벨런싱하기](https://velog.io/@no-int/Nginx%EB%A1%9C-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1%EC%9D%84-%ED%95%B4%EB%B3%B4%EC%9E%90)
+    - [Redis를 사용하여 다중서버 환경에서 session 유지하기](https://velog.io/@no-int/Redis%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-%EB%8B%A4%EC%A4%91%EC%84%9C%EB%B2%84-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-session-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0)
+    - [DB 이중화 구성 후 요청 분산(feat.Mybatis)](https://velog.io/@no-int/DB-%EC%9D%B4%EC%A4%91%ED%99%94-%EA%B5%AC%EC%84%B1-%ED%9B%84-%EC%9A%94%EC%B2%AD-%EB%B6%84%EC%82%B0feat.Mybatis-drx3kqj1)
+    - [쿼리 캐싱을 위한 Server PrepareStatement](https://velog.io/@no-int/%EC%BF%BC%EB%A6%AC-%EC%BA%90%EC%8B%B1%EC%9D%84-%EC%9C%84%ED%95%9C-Server-PrepareStatement)
